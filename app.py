@@ -10,7 +10,7 @@ st.set_page_config(
     layout="centered",
 )
 
-MODEL_FILE = "ANN.pki"
+MODEL_FILE = "ANN.pkl"
 VECTORIZER_FILE = "vectorizer.pkl"
 EXPECTED_FEATURES = 10  # Matches InputLayer batch_shape: [null, 10] in ANN.pki
 
